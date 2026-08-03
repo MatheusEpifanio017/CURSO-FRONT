@@ -1,0 +1,45 @@
+<body>
+<style>
+    body {
+        margin: 0;
+    }
+    .container {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+    .container > div {
+        display: flex;
+        flex: 1;
+    }
+    .container > div:last-child {
+        flex: 3;
+    }
+    .container > div div {
+        flex: 1;
+    }
+    #div-1 {
+        background-color: crimson;
+    }
+    #div-2 {
+        background-color: blue;
+    }
+    #div-3 {
+        background-color: cadetblue;
+    }
+    #div-4 {
+        background-color: darkblue;
+    }
+</style>
+
+<div class="container">
+    <div>
+        <div id="div-1"></div>
+        <div id="div-2"></div>
+    </div> 
+    <div>
+      <div id="div-3"></div>
+      <div id="div-4"></div>
+    </div>
+</div>
+</body>

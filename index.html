@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu site</title>
+  <style>
+    :root {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    ul {
+      list-style-type: none;
+      display: inline-flex;
+    }
+
+    li {
+      padding: 10px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+    /* afeta todas as sessões */
+    section {
+      height: 90vh;
+      margin: 0;
+    }
+    /* apenas sessão 1 */
+    section#section-1 {
+      display: flex;
+      flex-direction: column;
+    }
+
+    div#cabeçalho {
+      background-color: rgb(228,228,228);
+    }
+    div#cabeçalho-2 {
+      background-color: rgb(228, 228, 228);
+    }
+    img#laptop-escritorio {
+      margin-top: 40px;
+      border-radius: 20px;
+    }
+
+    section#section-1 > div {
+      display: flex;
+      flex: 1 ;
+    }
+
+    section#section-1 > div div {
+      flex: 1;
+    }
+
+    section#section-1 > div:last-child {
+      flex: 3;
+      background-color: #aab8b9;
+
+    }
+
+    section#section-1 h1 {
+      font-size: 140px;
+    }
+
+    section#section-1 h3 {
+      font-size: 50px;
+    }
+
+    section#section-1 p {
+      font-size: 40px;
+    }
+    /* apenas sessão 2 */
+    section#section-2 {
+      background-color: rgb(255, 255, 255);
+    }
+    section#section-2 {
+      display: flex;
+      flex-direction: column;
+    }
+
+    section#section-2 > div {
+      display: flex;
+      flex: 1 ;
+    }
+
+    section#section-2 > div div {
+      flex: 1;
+    }
+    section#section-2 >  div div:nth-child(2) {
+      flex: 2;
+    }
+    div#quem-sou-eu {
+      background-color: #aab8b9;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 20px;
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+    div#abaixo-quem-sou-eu {
+      background-color: #aab8b9;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 20px;
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+    img#laptop-mesa {
+      border-radius: 10px;
+    }
+    img#matheus-1 {
+      border-radius: 10px;
+      margin-top: 20px;
+      margin-left: 10px;
+    }
+ 
+    section#section-3 {
+      background-color: rgb(228, 228, 228);
+    }
+    section#section-3 {
+      display: flex;
+      flex-direction: column;
+    }
+
+    section#section-3 > div {
+      display: flex;
+      flex: 1 ;
+    }
+
+    section#section-3 > div div {
+      flex: 1;
+    }
+    div#sobre-mim {
+      background-color: #aab8b9;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 20px;
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+    div#sobre-mim-eng {
+      background-color: #aab8b9;
+      padding: 30px;
+      border-radius: 10px;
+      margin-top: 20px;
+      margin-left: 10px;
+      margin-right: 10px;
+    }
+    section#section-4 {
+      background-color: rgb(82, 59, 211);
+    }
+
+    section#section-5 {
+      background-color: red;
+    }
+  </style>
+</head>
+
+<body>
+  <nav style="display: none">
+    <ul>
+      <li><a href="#section-1">Home</a></li>
+      <li><a href="#section-2">Sobre</a></li>
+      <li><a href="#section-3">Serviços</a></li>
+      <li><a href="#section-4">Contato</a></li>
+      <li><a href="#section-5">Blog</a></li>
+    </ul>
+  </nav>
+
+  <section id="section-1">
+
+    <div>
+
+      <div id="cabeçalho">
+        <h3>𝖬𝖺𝗍𝗁𝖾𝗎𝗌 𝖤𝗉𝗂𝖿𝖺𝗇𝗂𝗈 𝖽𝖾 𝖲𝗈𝗎𝗓𝖺</h3>
+      </div>
+
+      <div id="cabeçalho-2">
+        <p>𝖢𝗅𝖾𝖺𝗇 𝖼𝗈𝖽𝖾, 𝖻𝖾𝖺𝗎𝗍𝗂𝖿𝗎𝗅 𝖽𝖾𝗌𝗂𝗀𝗇</p>
+      </div>
+
+    </div>
+
+    <div>
+
+      <div>
+        <h1>𝖶𝖾𝖻 𝖣𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋</h1>
+      </div>
+
+      <div>
+        <img id="laptop-escritorio" src="imagens/laptop-na-mesa.jpg" alt="Laptop sobre uma mesa de escritório" width="550" height="400" />
+      </div>
+      
+    </div>
+
+  </section>
+
+  <section id="section-2">
+    <div>
+
+        <div>
+          <img id="matheus-1" src="imagens/matheus-imagem.jpg" alt="Matheus Progamando nas competições Senac regional" width="600" height="600">
+        </div>
+
+        <div>
+
+          <div id="quem-sou-eu">
+
+           <h1>𝖰𝗎𝖾𝗆 𝗌𝗈𝗎 𝖾𝗎? | 𝖶𝗁𝗈 𝗂 𝖺𝗆?</h1>
+           <p>𝖣𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝖾𝖽𝗈𝗋 𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄 𝖣𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝖾𝖽𝗈𝗋 𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄 𝖼𝗈𝗆 𝖾𝗑𝗉𝖾𝗋𝗂ê𝗇𝖼𝗂𝖺 𝗇𝖺 𝖼𝗋𝗂𝖺çã𝗈 𝖽𝖾 𝖺𝗉𝗅𝗂𝖼𝖺çõ𝖾𝗌 𝗐𝖾𝖻 𝖾 𝗆𝗈𝖻𝗂𝗅𝖾 𝗉𝗈𝗇𝗍𝖺 𝖺 𝗉𝗈𝗇𝗍𝖺. 𝖤𝗌𝗉𝖾𝖼𝗂𝖺𝗅𝗂𝗓𝖺𝖽𝗈 𝖾𝗆 𝖼𝗈𝗇𝗌𝗍𝗋𝗎çã𝗈 𝖽𝖾 𝗂𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾𝗌 𝗆𝗈𝖽𝖾𝗋𝗇𝖺𝗌 𝖾 𝗋𝖾𝗌𝗉𝗈𝗇𝗌𝗂𝗏𝖺𝗌 𝗇𝗈 𝖥𝗋𝗈𝗇𝗍-𝖾𝗇𝖽, 𝗂𝗇𝗍𝖾𝗀𝗋𝖺𝖽𝖺𝗌 𝖺 𝖠𝖯𝖨𝗌 𝖾 𝖺𝗋𝗊𝗎𝗂𝗍𝖾𝗍𝗎𝗋𝖺𝗌 𝗌ó𝗅𝗂𝖽𝖺𝗌 𝗇𝗈 𝖡𝖺𝖼𝗄-𝖾𝗇𝖽. 𝖥𝗈𝖼𝖺𝖽𝗈 𝖾𝗆 𝖼ó𝖽𝗂𝗀𝗈 𝗅𝗂𝗆𝗉𝗈, 𝖺𝗅𝗍𝖺 𝗉𝖾𝗋𝖿𝗈𝗋𝗆𝖺𝗇𝖼𝖾 𝖾 𝗋𝖾𝗌𝗈𝗅𝗎çã𝗈 𝖽𝖾 𝗉𝗋𝗈𝖻𝗅𝖾𝗆𝖺𝗌.</p>
+           <p>𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄 𝖣𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋 𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄 𝖣𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋 𝗐𝗂𝗍𝗁 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝗂𝗇 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀 𝖾𝗇𝖽-𝗍𝗈-𝖾𝗇𝖽 𝗐𝖾𝖻 𝖺𝗇𝖽 𝗆𝗈𝖻𝗂𝗅𝖾 𝖺𝗉𝗉𝗅𝗂𝖼𝖺𝗍𝗂𝗈𝗇𝗌. 𝖲𝗉𝖾𝖼𝗂𝖺𝗅𝗂𝗓𝖾𝖽 𝗂𝗇 𝖽𝖾𝗏𝖾𝗅𝗈𝗉𝗂𝗇𝗀 𝗆𝗈𝖽𝖾𝗋𝗇, 𝗋𝖾𝗌𝗉𝗈𝗇𝗌𝗂𝗏𝖾 𝖿𝗋𝗈𝗇𝗍-𝖾𝗇𝖽 𝗂𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾𝗌 𝗂𝗇𝗍𝖾𝗀𝗋𝖺𝗍𝖾𝖽 𝗐𝗂𝗍𝗁 𝗋𝗈𝖻𝗎𝗌𝗍 𝖻𝖺𝖼𝗄-𝖾𝗇𝖽 𝖠𝖯𝖨𝗌. 𝖥𝗈𝖼𝗎𝗌𝖾𝖽 𝗈𝗇 𝖼𝗅𝖾𝖺𝗇 𝖼𝗈𝖽𝖾, 𝗁𝗂𝗀𝗁 𝗉𝖾𝗋𝖿𝗈𝗋𝗆𝖺𝗇𝖼𝖾, 𝖺𝗇𝖽 𝗉𝗋𝗈𝖻𝗅𝖾𝗆-𝗌𝗈𝗅𝗏𝗂𝗇𝗀.</p>
+          
+          </div>
+
+          <div id="abaixo-quem-sou-eu">
+            <img id="laptop-mesa" src="imagens/laptop-mesa.jpg" alt="laptop com codigos em uma mesa" width="33%">
+          </div>
+        </div>
+
+    </div>
+
+  </section>
+
+  <section id="section-3">
+    <div>
+
+      <div id="sobre-mim">
+        <h1>𝖲𝗈𝖻𝗋𝖾 𝗆𝗂𝗆</h1>
+        <p>𝖲𝗈𝗎 𝖾𝗌𝗍𝗎𝖽𝖺𝗇𝗍𝖾 𝖽𝖾 𝖣𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝗂𝗆𝖾𝗇𝗍𝗈 𝖽𝖾 𝖲𝗂𝗌𝗍𝖾𝗆𝖺𝗌 𝗇𝗈 𝖲𝖾𝗇𝖺𝖼 𝖾 𝖾𝗌𝗍𝗈𝗎 𝖾𝗆 𝖻𝗎𝗌𝖼𝖺 𝖽𝖺 𝗆𝗂𝗇𝗁𝖺 𝗉𝗋𝗂𝗆𝖾𝗂𝗋𝖺 𝗈𝗉𝗈𝗋𝗍𝗎𝗇𝗂𝖽𝖺𝖽𝖾 𝗇𝗈 𝗆𝖾𝗋𝖼𝖺𝖽𝗈 𝖽𝖾 𝗍𝖾𝖼𝗇𝗈𝗅𝗈𝗀𝗂𝖺 𝖼𝗈𝗆𝗈 𝖣𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝖾𝖽𝗈𝗋 𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄. 𝖣𝗎𝗋𝖺𝗇𝗍𝖾 𝖺 𝗆𝗂𝗇𝗁𝖺 𝖿𝗈𝗋𝗆𝖺çã𝗈, 𝗏𝖾𝗇𝗁𝗈 𝖽𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝖾𝗇𝖽𝗈 𝗉𝗋𝗈𝗃𝖾𝗍𝗈𝗌 𝗉𝗋á𝗍𝗂𝖼𝗈𝗌 𝖺𝗉𝗅𝗂𝖼𝖺𝗇𝖽𝗈 𝖼𝗈𝗇𝖼𝖾𝗂𝗍𝗈𝗌 𝖽𝖾 𝖥𝗋𝗈𝗇𝗍-𝖾𝗇𝖽 𝖾 𝖡𝖺𝖼𝗄-𝖾𝗇𝖽, 𝖼𝗋𝗂𝖺çã𝗈 𝖽𝖾 𝖠𝖯𝖨𝗌 𝖾 𝗆𝗈𝖽𝖾𝗅𝖺𝗀𝖾𝗆 𝖽𝖾 𝖻𝖺𝗇𝖼𝗈 𝖽𝖾 𝖽𝖺𝖽𝗈𝗌. 𝖮𝖻𝗃𝖾𝗍𝗂𝗏𝗈 𝖯𝗋𝗈𝖿𝗂𝗌𝗌𝗂𝗈𝗇𝖺𝗅: 𝖨𝗇𝗍𝖾𝗀𝗋𝖺𝗋 𝗎𝗆𝖺 𝖾𝗊𝗎𝗂𝗉𝖾 𝖽𝖾 𝗍𝖾𝖼𝗇𝗈𝗅𝗈𝗀𝗂𝖺 𝗈𝗇𝖽𝖾 𝖾𝗎 𝗉𝗈𝗌𝗌𝖺 𝖺𝗉𝗅𝗂𝖼𝖺𝗋 𝗈𝗌 𝖼𝗈𝗇𝗁𝖾𝖼𝗂𝗆𝖾𝗇𝗍𝗈𝗌 𝖺𝖽𝗊𝗎𝗂𝗋𝗂𝖽𝗈𝗌 𝗇𝗈 𝖼𝗎𝗋𝗌𝗈, 𝖺𝗉𝗋𝖾𝗇𝖽𝖾𝗋 𝖼𝗈𝗆 𝗉𝗋𝗈𝖿𝗂𝗌𝗌𝗂𝗈𝗇𝖺𝗂𝗌 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝗍𝖾𝗌 𝖾 𝖺𝗀𝗋𝖾𝗀𝖺𝗋 𝗏𝖺𝗅𝗈𝗋 𝗇𝗈 𝖽𝖾𝗌𝖾𝗇𝗏𝗈𝗅𝗏𝗂𝗆𝖾𝗇𝗍𝗈 𝖽𝖾 𝗌𝗈𝗅𝗎çõ𝖾𝗌 𝖽𝗂𝗀𝗂𝗍𝖺𝗂𝗌.</p>
+      </div>
+      <div id="sobre-mim-eng">
+        <h1>𝖠𝖻𝗈𝗎𝗍 𝗆𝖾</h1>
+        <p>𝖨 𝖺𝗆 𝖺 𝖲𝗒𝗌𝗍𝖾𝗆𝗌 𝖣𝖾𝗏𝖾𝗅𝗈𝗉𝗆𝖾𝗇𝗍 𝗌𝗍𝗎𝖽𝖾𝗇𝗍 𝖺𝗍 𝖲𝖾𝗇𝖺𝖼, 𝖺𝖼𝗍𝗂𝗏𝖾𝗅𝗒 𝗌𝖾𝖾𝗄𝗂𝗇𝗀 𝗆𝗒 𝖿𝗂𝗋𝗌𝗍 𝗍𝖾𝖼𝗁 𝗋𝗈𝗅𝖾 𝖺𝗌 𝖺 𝖩𝗎𝗇𝗂𝗈𝗋 𝗈𝗋 𝖨𝗇𝗍𝖾𝗋𝗇 𝖥𝗎𝗅𝗅 𝖲𝗍𝖺𝖼𝗄 𝖣𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋.𝖳𝗁𝗋𝗈𝗎𝗀𝗁𝗈𝗎𝗍 𝗆𝗒 𝗌𝗍𝗎𝖽𝗂𝖾𝗌, 𝖨 𝗁𝖺𝗏𝖾 𝖻𝖾𝖾𝗇 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀 𝗁𝖺𝗇𝖽𝗌-𝗈𝗇 𝗉𝗋𝗈𝗃𝖾𝖼𝗍𝗌 𝖺𝗉𝗉𝗅𝗒𝗂𝗇𝗀 𝖥𝗋𝗈𝗇𝗍-𝖾𝗇𝖽 𝖺𝗇𝖽 𝖡𝖺𝖼𝗄-𝖾𝗇𝖽 𝖼𝗈𝗇𝖼𝖾𝗉𝗍𝗌, 𝖠𝖯𝖨 𝖽𝖾𝗏𝖾𝗅𝗈𝗉𝗆𝖾𝗇𝗍, 𝖺𝗇𝖽 𝖽𝖺𝗍𝖺𝖻𝖺𝗌𝖾 𝗆𝗈𝖽𝖾𝗅𝗂𝗇𝗀. 𝖨 𝖺𝗆 𝖽𝗋𝗂𝗏𝖾𝗇 𝖻𝗒 𝖼𝗎𝗋𝗂𝗈𝗌𝗂𝗍𝗒, 𝖼𝗈𝗇𝗍𝗂𝗇𝗎𝗈𝗎𝗌 𝗅𝖾𝖺𝗋𝗇𝗂𝗇𝗀, 𝖺𝗇𝖽 𝖺 𝗉𝖺𝗌𝗌𝗂𝗈𝗇 𝖿𝗈𝗋 𝗌𝗈𝗅𝗏𝗂𝗇𝗀 𝗉𝗋𝗈𝖻𝗅𝖾𝗆𝗌 𝗍𝗁𝗋𝗈𝗎𝗀𝗁 𝖼𝗈𝖽𝖾.𝖢𝖺𝗋𝖾𝖾𝗋 𝖦𝗈𝖺𝗅: 𝖳𝗈 𝗃𝗈𝗂𝗇 𝖺 𝗍𝖾𝖼𝗁 𝗍𝖾𝖺𝗆 𝗐𝗁𝖾𝗋𝖾 𝖨 𝖼𝖺𝗇 𝖺𝗉𝗉𝗅𝗒 𝗆𝗒 𝖺𝖼𝖺𝖽𝖾𝗆𝗂𝖼 𝗄𝗇𝗈𝗐𝗅𝖾𝖽𝗀𝖾, 𝗅𝖾𝖺𝗋𝗇 𝖿𝗋𝗈𝗆 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾𝖽 𝖽𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋𝗌, 𝖺𝗇𝖽 𝖼𝗈𝗇𝗍𝗋𝗂𝖻𝗎𝗍𝖾 𝗍𝗈 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀 𝖽𝗂𝗀𝗂𝗍𝖺𝗅 𝗌𝗈𝗅𝗎𝗍𝗂𝗈𝗇𝗌.</p>
+      </div>
+
+    </div>
+
+
+    <div>
+
+      <div></div>
+      <div></div>
+    </div>
+
+  </section>
+
+  <section id="section-4"></section>
+  <section id="section-5"></section>
+</body> 
+
+</html>
